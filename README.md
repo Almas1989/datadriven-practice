@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/laser_lark_5050), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Months in Motion](./practice/sql/months-in-motion) | SQL | Medium | 2026-12-03 |
 | [Past the Threshold](./practice/sql/past-the-threshold) | SQL | Medium | 2026-11-24 |
 | [The Premium Shelf](./practice/sql/the-premium-shelf) | SQL | Medium | 2026-11-23 |
 | [Normalization Tradeoffs in Practice](./practice/sql/normalization-tradeoffs-in-practice) | SQL | Hard | 2026-11-13 |
