@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/laser_lark_5050), committe
 |---|---|---|---|
 | [Months in Motion](./practice/sql/months-in-motion) | SQL | Medium | 2026-12-03 |
 | [Past the Threshold](./practice/sql/past-the-threshold) | SQL | Medium | 2026-11-24 |
-| [The Premium Shelf](./practice/sql/the-premium-shelf) | SQL | Medium | 2026-11-23 |
+| [The Premium Shelf](./practice/sql/the-premium-shelf) | SQL | Hard | 2026-11-23 |
 | [Normalization Tradeoffs in Practice](./practice/sql/normalization-tradeoffs-in-practice) | SQL | Easy | 2026-11-13 |
 | [High-Output Creators](./practice/sql/high-output-creators) | SQL | Medium | 2026-11-12 |
 | [Ghost Products](./practice/sql/ghost-products) | SQL | Easy | 2026-11-09 |
