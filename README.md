@@ -14,7 +14,7 @@ Scored work from [DataDriven](https://datadriven.io/u/laser_lark_5050), committe
 | [Normalization Tradeoffs in Practice](./practice/sql/normalization-tradeoffs-in-practice) | SQL | Easy | 2026-11-13 |
 | [High-Output Creators](./practice/sql/high-output-creators) | SQL | Medium | 2026-11-12 |
 | [Ghost Products](./practice/sql/ghost-products) | SQL | Easy | 2026-11-09 |
-| [Cheapest Cost Per Region](./practice/sql/cheapest-cost-per-region) | SQL | Easy | 2026-11-05 |
+| [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-11-05 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-11-03 |
 | [After Hours API Calls](./practice/sql/after-hours-api-calls) | SQL | Medium | 2026-10-29 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-10-28 |
