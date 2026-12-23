@@ -12,7 +12,7 @@ Scored work from [DataDriven](https://datadriven.io/u/laser_lark_5050), committe
 | [Past the Threshold](./practice/sql/past-the-threshold) | SQL | Easy | 2026-11-24 |
 | [The Premium Shelf](./practice/sql/the-premium-shelf) | SQL | Hard | 2026-11-23 |
 | [Shelf Worth](./practice/sql/shelf-worth) | SQL | Easy | 2026-11-13 |
-| [High-Output Creators](./practice/sql/high-output-creators) | SQL | Medium | 2026-11-12 |
+| [Sixty Minutes of Fame](./practice/sql/sixty-minutes-of-fame) | SQL | Medium | 2026-11-12 |
 | [Ghost Products](./practice/sql/ghost-products) | SQL | Easy | 2026-11-09 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-11-05 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-11-03 |
