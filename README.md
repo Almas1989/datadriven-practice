@@ -16,7 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/laser_lark_5050), committe
 | [Ghost Products](./practice/sql/ghost-products) | SQL | Easy | 2026-11-09 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-11-05 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-11-03 |
-| [After Hours API Calls](./practice/sql/after-hours-api-calls) | SQL | Medium | 2026-10-29 |
+| [After the Desk Goes Dark](./practice/sql/after-the-desk-goes-dark) | SQL | Medium | 2026-10-29 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-10-28 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-10-28 |
 
